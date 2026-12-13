@@ -1,0 +1,39 @@
+const products=[
+{name:'Jabón de corazón de amarre',cat:'Jabones',price:5,img:'assets/jabon-corazon-amarre.png',desc:'Nuestro jabón estrella en forma de corazón, atado con cordón.'},
+{name:'Jabón de rosas',cat:'Jabones',price:3,desc:'Humecta la piel con un delicado aroma a rosas de Castilla.'},
+{name:'Jabón de miel',cat:'Jabones',price:3,desc:'Hidratante, antibacterial y nutritivo para pieles delicadas.'},
+{name:'Jabón de avena',cat:'Jabones',price:3,desc:'Calma, hidrata y limpia suavemente.'},
+{name:'Jabón de café y miel',cat:'Jabones',price:3,desc:'Energizante e ideal para piel reseca.'},
+{name:'Crema de rosas',cat:'Rosas',price:'5 / 10',desc:'Hidratante de día o de noche con aroma a rosas.'},
+{name:'Aceite de rosas',cat:'Rosas',price:10,desc:'Hidrata rostro, cuerpo y manos.'},
+{name:'Jabón de vino',cat:'Vino',price:3,desc:'Antioxidante y de efecto antiedad.'},
+{name:'Crema de vino',cat:'Vino',price:'5 / 10',desc:'Rejuvenecedora, natural y sin químicos.'},
+{name:'Jabón de café',cat:'Café',price:3,desc:'Limpieza natural con café salvadoreño.'},
+{name:'Aceite esencial de café',cat:'Café',price:10,img:'assets/aceite-cafe.png',desc:'Hidratante y energizante para piel y cabello.'},
+{name:'Protector solar mineral',cat:'Cuidado facial',price:20,img:'assets/protector-solar.png',desc:'Protección mineral con zinc y cera de abeja.'},
+{name:'Botox natural anís',cat:'Aceites y serum',price:25,img:'assets/botox-anis.png',desc:'Cuidado nocturno para una piel más joven y brillante.'},
+{name:'Aceite de aguacate',cat:'Aceites y serum',price:10,desc:'Vitamina E para tonificar y nutrir la piel.'},
+{name:'Aceite de coco',cat:'Aceites y serum',price:7,desc:'Humectación para rostro y cuerpo.'},
+{name:'Manteca coco-karité',cat:'Mantecas',price:8,desc:'Hidratación profunda con grasas naturales.'},
+{name:'Crema de maracuyá',cat:'Mantecas',price:'10 / 25',img:'assets/crema-maracuya.png',desc:'Ultrahidratante, con vitamina C.'},
+{name:'Exfoliante de menta',cat:'Mantecas',price:15,img:'assets/exfoliante-menta.png',desc:'Menta refrescante y granos de café limpiadores.'},
+{name:'Manteca de café',cat:'Mantecas',price:8,desc:'Reanimante y humectante con café orgánico.'},
+{name:'Desodorante natural',cat:'Cuerpo',price:3,desc:'Humectante y libre de químicos.'},
+{name:'Cera de barba',cat:'Barba',price:3,desc:'Hidratación y forma para barba y piel.'},
+{name:'Aceite de barba',cat:'Barba',price:4,desc:'Brillo, suavidad e hidratación.'},
+{name:'Shampoo 3 hierbas',cat:'Cabello',price:10,desc:'Fortalece, promueve el crecimiento y revive la hebra.'},
+{name:'Acondicionador de colágeno natural',cat:'Cabello',price:10,desc:'Brillo, suavidad y desenredo con poder de plátano.'},
+{name:'Tónico romero leave in',cat:'Cabello',price:10,img:'assets/tonico-romero.png',desc:'Tónico natural anticaída y crecimiento.'},
+{name:'Bruma de menta',cat:'Brumas',price:5,desc:'Aroma refrescante para tu hogar.'},
+{name:'Bruma cítrica',cat:'Brumas',price:5,desc:'Aroma energizante para tus espacios.'},
+{name:'Agua floral',cat:'Brumas',price:5,desc:'Para purificación de tu espacio.'},
+{name:'Lip balm',cat:'Bienestar',price:3,desc:'Color natural para labios y mejillas.'},
+{name:'Sales de baño',cat:'Bienestar',price:5,desc:'Flores, sales y esencias para relajarte.'},
+{name:'Mezclas de té natural',cat:'Bienestar',price:4,desc:'Especias, hierbas y flores para una infusión relajante.'}
+];
+const grid=document.querySelector('#productGrid'),filters=document.querySelector('#filters');let active='Todos',cart=[];
+const cats=['Todos',...new Set(products.map(p=>p.cat))];filters.innerHTML=cats.map(c=>`<button class="filter ${c==='Todos'?'active':''}" data-cat="${c}">${c}</button>`).join('');
+function render(){grid.innerHTML=products.filter(p=>active==='Todos'||p.cat===active).map((p,i)=>`<article class="product-card"><div class="product-media">${p.img?`<img src="${p.img}" alt="${p.name}">`:'<div class="placeholder" aria-label="Imagen próximamente"></div>'}<span class="tag">${p.img?'Disponible':'Próximamente'}</span></div><div class="product-info"><div><h3>${p.name}</h3><p>${p.desc}</p><button class="add" data-index="${products.indexOf(p)}">+ Agregar al carrito</button></div><strong class="price">$${p.price}</strong></div></article>`).join('');document.querySelectorAll('.add').forEach(b=>b.onclick=()=>{cart.push(products[b.dataset.index]);updateCart()})}
+filters.onclick=e=>{if(e.target.matches('.filter')){active=e.target.dataset.cat;document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b===e.target));render()}};
+function updateCart(){document.querySelector('#cartCount').textContent=cart.length;document.querySelector('#cartItems').innerHTML=cart.length?cart.map((p,i)=>`<div class="cart-row"><span>${p.name}</span><strong>$${p.price}</strong></div>`).join(''):'<p class="empty">Aún no has agregado productos.</p>';document.querySelector('#cartTotal').textContent='$'+cart.reduce((s,p)=>s+(typeof p.price==='number'?p.price:Number(String(p.price).split('/')[0])),0)}
+document.querySelector('#cartButton').onclick=()=>{document.querySelector('#cartPanel').classList.add('open')};document.querySelector('#closeCart').onclick=()=>document.querySelector('#cartPanel').classList.remove('open');render();
