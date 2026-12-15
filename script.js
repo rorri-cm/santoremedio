@@ -2,7 +2,7 @@ const products=[
 {name:'Jabón de corazón de amarre',cat:'Jabones',price:5,img:'assets/jabon-corazon-amarre.jpg',desc:'Nuestro jabón estrella en forma de corazón, atado con cordón.'},
 {name:'Jabón de rosas',cat:'Jabones',price:3,desc:'Humecta la piel con un delicado aroma a rosas de Castilla.'},
 {name:'Jabón de miel',cat:'Jabones',price:3,desc:'Hidratante, antibacterial y nutritivo para pieles delicadas.'},
-{name:'Jabón de avena y matcha',cat:'Jabones',price:3,img:'assets/jabon-avena-matcha-xmas.jpg',desc:'Calma, hidrata y limpia suavemente.'},
+{name:'Jabón de avena y matcha',cat:'Jabones',price:3,img:'assets/jabon-avena.jpg',desc:'Calma, hidrata y limpia suavemente.'},
 {name:'Jabón de café',cat:'Jabones',price:3,img:'assets/jabon-cafe-xmas.jpg',desc:'Energizante e ideal para piel reseca.'},
 {name:'Crema de rosas',cat:'Rosas',price:'5 / 10',desc:'Hidratante de día o de noche con aroma a rosas.'},
 {name:'Aceite de rosas',cat:'Rosas',price:10,desc:'Hidrata rostro, cuerpo y manos.'},
