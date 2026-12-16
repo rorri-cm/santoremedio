@@ -1,6 +1,6 @@
 const products=[
 {name:'Jabón de corazón de amarre',cat:'Jabonería artesanal',price:5,img:'assets/jabon-corazon-amarre.jpg',desc:'Nuestro jabón estrella en forma de corazón, atado con cordón.'},
-{name:'Jabón de rosas',cat:'Jabonería artesanal',price:3,desc:'Humecta la piel con un delicado aroma a rosas de Castilla.'},
+{name:'Jabón de rosas',cat:'Jabonería artesanal',price:3,img:'assets/jabon-rosas-xmas.jpg',desc:'Humecta la piel con un delicado aroma a rosas de Castilla.'},
 {name:'Jabón de miel',cat:'Jabonería artesanal',price:3,desc:'Hidratante, antibacterial y nutritivo para pieles delicadas.'},
 {name:'Jabón de avena y matcha',cat:'Jabonería artesanal',price:3,img:'assets/jabon-avena.jpg',desc:'Calma, hidrata y limpia suavemente.'},
 {name:'Jabón de café',cat:'Líneas naturales',price:3,img:'assets/jabon-cafe-xmas.jpg',desc:'Energizante e ideal para piel reseca.'},
