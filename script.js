@@ -8,7 +8,7 @@ const products=[
 {name:'Gel de maracuyá',cat:'Hidratantes',price:10,img:'assets/jabon-gel-maracuya.jpg',desc:'Gel hidratante corporal de maracuyá.'},
 {name:'Crema de rosas',cat:'Hidratantes',price:'5 / 10',img:'assets/crema-rosas.jpg',desc:'Hidratante de día o de noche con aroma a rosas.'},
 {name:'Aceite de rosas',cat:'Hidratantes',price:10,desc:'Hidrata rostro, cuerpo y manos.'},
-{name:'Jabón de vino',cat:'Hidratantes',price:3,desc:'Antioxidante y de efecto antiedad.'},
+{name:'Jabón de vino',cat:'Hidratantes',price:3,img:'assets/jabon-vino.jpg',desc:'Antioxidante y de efecto antiedad.'},
 {name:'Crema de vino',cat:'Hidratantes',price:'5 / 10',desc:'Rejuvenecedora, natural y sin químicos.'},
 {name:'Aceite de café',cat:'Hidratantes',price:10,img:'assets/aceite-cafe.jpg',desc:'Hidratante y energizante para piel y cabello.'},
 {name:'Protector solar mineral',cat:'Cuidado personal',price:20,img:'assets/protector-solar.jpg',desc:'Protección mineral con zinc y cera de abeja.'},
