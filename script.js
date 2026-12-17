@@ -1,22 +1,22 @@
 const products=[
 {name:'Jabón de corazón de amarre',cat:'Jabonería artesanal',price:5,img:'assets/jabon-corazon-amarre.jpg',desc:'Nuestro jabón estrella en forma de corazón, atado con cordón.'},
-{name:'Jabón de rosas',cat:'Líneas naturales',price:3,img:'assets/jabon-rosas-xmas.jpg',desc:'Humecta la piel con un delicado aroma a rosas de Castilla.'},
+{name:'Jabón de rosas',cat:'Hidratantes',price:3,img:'assets/jabon-rosas-xmas.jpg',desc:'Humecta la piel con un delicado aroma a rosas de Castilla.'},
 {name:'Jabón de miel',cat:'Jabonería artesanal',price:3,img:'assets/jabones-miel-xmas.jpg',desc:'Hidratante, antibacterial y nutritivo para pieles delicadas.'},
 {name:'Jabón de canela',cat:'Jabonería artesanal',price:3,img:'assets/jabon-canela.jpg',desc:'Jabón artesanal aromático con notas cálidas de canela.'},
 {name:'Jabón de avena',cat:'Jabonería artesanal',price:3,img:'assets/jabon-avena.jpg',desc:'Calma, hidrata y limpia suavemente.'},
 {name:'Shampoo de café',cat:'Cabello',price:3,img:'assets/jabon-cafe-xmas.jpg',desc:'Limpieza energizante y cuidado natural para el cabello.'},
-{name:'Gel de maracuyá',cat:'Líneas naturales',price:10,img:'assets/jabon-gel-maracuya.jpg',desc:'Gel hidratante corporal de maracuyá.'},
-{name:'Crema de rosas',cat:'Hidratación',price:'5 / 10',desc:'Hidratante de día o de noche con aroma a rosas.'},
-{name:'Aceite de rosas',cat:'Líneas naturales',price:10,desc:'Hidrata rostro, cuerpo y manos.'},
-{name:'Jabón de vino',cat:'Líneas naturales',price:3,desc:'Antioxidante y de efecto antiedad.'},
-{name:'Crema de vino',cat:'Hidratación',price:'5 / 10',desc:'Rejuvenecedora, natural y sin químicos.'},
-{name:'Aceite de café',cat:'Líneas naturales',price:10,img:'assets/aceite-cafe.jpg',desc:'Hidratante y energizante para piel y cabello.'},
+{name:'Gel de maracuyá',cat:'Hidratantes',price:10,img:'assets/jabon-gel-maracuya.jpg',desc:'Gel hidratante corporal de maracuyá.'},
+{name:'Crema de rosas',cat:'Hidratantes',price:'5 / 10',desc:'Hidratante de día o de noche con aroma a rosas.'},
+{name:'Aceite de rosas',cat:'Hidratantes',price:10,desc:'Hidrata rostro, cuerpo y manos.'},
+{name:'Jabón de vino',cat:'Hidratantes',price:3,desc:'Antioxidante y de efecto antiedad.'},
+{name:'Crema de vino',cat:'Hidratantes',price:'5 / 10',desc:'Rejuvenecedora, natural y sin químicos.'},
+{name:'Aceite de café',cat:'Hidratantes',price:10,img:'assets/aceite-cafe.jpg',desc:'Hidratante y energizante para piel y cabello.'},
 {name:'Protector solar mineral',cat:'Cuidado personal',price:20,img:'assets/protector-solar.jpg',desc:'Protección mineral con zinc y cera de abeja.'},
 {name:'Botox natural anís',cat:'Aceites y serums',price:25,img:'assets/botox-anis.jpg',desc:'Cuidado nocturno para una piel más joven y brillante.'},
 {name:'Aceite de aguacate',cat:'Aceites y serums',price:10,desc:'Vitamina E para tonificar y nutrir la piel.'},
 {name:'Aceite de coco',cat:'Aceites y serums',price:7,img:'assets/serum-coco-xmas.jpg',desc:'Humectación para rostro y cuerpo.'},
 {name:'Manteca coco-karité',cat:'Mantecas corporales',price:8,img:'assets/mantequilla-coco-xmas.jpg',desc:'Hidratación profunda con grasas naturales.'},
-{name:'Crema de maracuyá',cat:'Hidratación',price:'10 / 25',img:'assets/crema-maracuya.jpg',desc:'Ultrahidratante, con vitamina C.'},
+{name:'Crema de maracuyá',cat:'Hidratantes',price:'10 / 25',img:'assets/crema-maracuya.jpg',desc:'Ultrahidratante, con vitamina C.'},
 {name:'Exfoliante de menta',cat:'Mantecas corporales',price:15,img:'assets/exfoliante-menta.jpg',desc:'Menta refrescante y granos de café limpiadores.'},
 {name:'Manteca de café',cat:'Mantecas corporales',price:8,desc:'Reanimante y humectante con café orgánico.'},
 {name:'Vela para masajes',cat:'Relajantes',price:6,img:'assets/vela.jpg',desc:'Vela artesanal para masajes y momentos de relajación.'},
@@ -29,14 +29,14 @@ const products=[
 {name:'Bruma de menta',cat:'Brumas',price:5,img:'assets/bruma-menta-xmas.jpg',desc:'Aroma refrescante para tu hogar.'},
 {name:'Bruma de cítricos',cat:'Brumas',price:5,img:'assets/bruma-citricos-xmas.jpg',desc:'Aroma vibrante y luminoso para tu hogar.'},
 {name:'Bruma cítrica',cat:'Brumas',price:5,desc:'Aroma energizante para tus espacios.'},
-{name:'Agua de rosas',cat:'Líneas naturales',price:5,img:'assets/agua-rosas-xmas.jpg',desc:'Bruma floral refrescante para tu piel y tus rituales.'},
+{name:'Agua de rosas',cat:'Hidratantes',price:5,img:'assets/agua-rosas-xmas.jpg',desc:'Bruma floral refrescante para tu piel y tus rituales.'},
 {name:'Balm labios y mejillas natural',cat:'Maquillaje',price:4,desc:'Color natural para labios y mejillas.'},
 {name:'Sales de baño',cat:'Relajantes',price:5,desc:'Flores, sales y esencias para relajarte.'},
 {name:'Mezclas de té natural',cat:'Relajantes',price:4,desc:'Especias, hierbas y flores para una infusión relajante.'}
 ,{name:'Kit de rosas',cat:'Kits',price:20,img:'assets/kit-rosas.jpg',desc:'Jabón, crema y agua de rosas para un ritual completo de hidratación.'}
 ];
 const grid=document.querySelector('#productGrid'),filters=document.querySelector('#filters'),searchInput=document.querySelector('#searchInput');let active='Todos',cart=[];
-const cats=['Todos','Jabonería artesanal','Líneas naturales','Hidratación','Aceites y serums','Mantecas corporales','Cabello','Cuidado personal','Maquillaje','Relajantes','Brumas','Kits'];filters.innerHTML=cats.map(c=>`<button class="filter ${c==='Todos'?'active':''}" data-cat="${c}">${c}</button>`).join('');
+const cats=['Todos','Jabonería artesanal','Hidratantes','Aceites y serums','Mantecas corporales','Cabello','Cuidado personal','Maquillaje','Relajantes','Brumas','Kits'];filters.innerHTML=cats.map(c=>`<button class="filter ${c==='Todos'?'active':''}" data-cat="${c}">${c}</button>`).join('');
 function render(){const query=(searchInput?.value||'').toLowerCase().trim();grid.innerHTML=products.filter(p=>(active==='Todos'||p.cat===active)&&(!query||`${p.name} ${p.cat} ${p.desc}`.toLowerCase().includes(query))).map(p=>{const index=products.indexOf(p);const qty=cart.filter(item=>item===p).length;return `<article class="product-card"><div class="product-media">${p.img?`<img src="${p.img}?v=20261216" alt="${p.name}" loading="eager" decoding="sync">`:'<div class="placeholder" aria-label="Imagen próximamente"></div>'}<span class="tag">${p.img?'Disponible':'Próximamente'}</span></div><div class="product-info"><div><h3>${p.name}</h3><p>${p.desc}</p><div class="product-actions"><button class="qty-btn" data-action="minus" data-index="${index}" aria-label="Quitar una unidad">−</button><span class="qty-value" data-qty-index="${index}">${qty}</span><button class="qty-btn" data-action="plus" data-index="${index}" aria-label="Agregar una unidad">+</button><button class="add" data-action="sync" data-index="${index}">${qty?'Actualizar carrito':'Agregar al carrito'}</button></div></div><strong class="price">$${p.price}</strong></div></article>`}).join('')||'<p class="empty no-results">No encontramos productos con esa búsqueda.</p>'}
 function refreshCardQuantities(){document.querySelectorAll('[data-qty-index]').forEach(el=>{const index=Number(el.dataset.qtyIndex),qty=cart.filter(item=>item===products[index]).length;el.textContent=qty;const add=el.parentElement.querySelector('.add');if(add)add.textContent=qty?'Actualizar carrito':'Agregar al carrito'})}
 filters.onclick=e=>{if(e.target.matches('.filter')){active=e.target.dataset.cat;document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b===e.target));render()}};
