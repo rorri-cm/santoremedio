@@ -2,6 +2,7 @@ const products=[
 {name:'Jabón de corazón de amarre',cat:'Jabonería artesanal',price:5,img:'assets/jabon-corazon-amarre.jpg',desc:'Nuestro jabón estrella en forma de corazón, atado con cordón.'},
 {name:'Jabón de rosas',cat:'Jabonería artesanal',price:3,img:'assets/jabon-rosas-xmas.jpg',desc:'Humecta la piel con un delicado aroma a rosas de Castilla.'},
 {name:'Jabón de miel',cat:'Jabonería artesanal',price:3,img:'assets/jabones-miel-xmas.jpg',desc:'Hidratante, antibacterial y nutritivo para pieles delicadas.'},
+{name:'Jabón de canela',cat:'Jabonería artesanal',price:3,img:'assets/jabon-canela.jpg',desc:'Jabón artesanal aromático con notas cálidas de canela.'},
 {name:'Jabón de avena y matcha',cat:'Jabonería artesanal',price:3,img:'assets/jabon-avena.jpg',desc:'Calma, hidrata y limpia suavemente.'},
 {name:'Shampoo de café',cat:'Cabello',price:3,img:'assets/jabon-cafe-xmas.jpg',desc:'Limpieza energizante y cuidado natural para el cabello.'},
 {name:'Jabón gel de maracuyá',cat:'Jabonería artesanal',price:10,img:'assets/jabon-gel-maracuya.jpg',desc:'Gel hidratante corporal de maracuyá.'},
