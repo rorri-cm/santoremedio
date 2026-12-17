@@ -6,7 +6,7 @@ const products=[
 {name:'Jabón de avena',cat:'Jabonería artesanal',price:3,img:'assets/jabon-avena.jpg',desc:'Calma, hidrata y limpia suavemente.'},
 {name:'Shampoo de café',cat:'Cabello',price:3,img:'assets/jabon-cafe-xmas.jpg',desc:'Limpieza energizante y cuidado natural para el cabello.'},
 {name:'Gel de maracuyá',cat:'Hidratantes',price:10,img:'assets/jabon-gel-maracuya.jpg',desc:'Gel hidratante corporal de maracuyá.'},
-{name:'Crema de rosas',cat:'Hidratantes',price:'5 / 10',desc:'Hidratante de día o de noche con aroma a rosas.'},
+{name:'Crema de rosas',cat:'Hidratantes',price:'5 / 10',img:'assets/crema-rosas.jpg',desc:'Hidratante de día o de noche con aroma a rosas.'},
 {name:'Aceite de rosas',cat:'Hidratantes',price:10,desc:'Hidrata rostro, cuerpo y manos.'},
 {name:'Jabón de vino',cat:'Hidratantes',price:3,desc:'Antioxidante y de efecto antiedad.'},
 {name:'Crema de vino',cat:'Hidratantes',price:'5 / 10',desc:'Rejuvenecedora, natural y sin químicos.'},
