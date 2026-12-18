@@ -17,6 +17,7 @@ const products=[
 {name:'Serum de vitamina C',cat:'Aceites y serums',price:7,img:'assets/serum-coco-xmas.jpg',desc:'Serum iluminador y revitalizante para el cuidado facial.'},
 {name:'Manteca coco-karité',cat:'Mantecas corporales',price:8,img:'assets/mantequilla-coco-xmas.jpg',desc:'Hidratación profunda con grasas naturales.'},
 {name:'Crema de maracuyá',cat:'Hidratantes',price:'10 / 25',img:'assets/crema-maracuya.jpg',desc:'Ultrahidratante, con vitamina C.'},
+{name:'Crema de lavanda',cat:'Hidratantes',price:'5 / 10',img:'assets/crema-lavanda.jpg',desc:'Crema relajante y aromática para una hidratación suave.'},
 {name:'Exfoliante de menta',cat:'Mantecas corporales',price:15,img:'assets/exfoliante-menta.jpg',desc:'Menta refrescante y granos de café limpiadores.'},
 {name:'Exfoliante de café',cat:'Mantecas corporales',price:15,img:'assets/exfoliante-cafe.jpg',desc:'Exfoliante revitalizante con café para una piel suave y renovada.'},
 {name:'Manteca de café',cat:'Mantecas corporales',price:8,img:'assets/manteca-cafe.jpg',desc:'Reanimante y humectante con café orgánico.'},
