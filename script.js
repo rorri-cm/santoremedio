@@ -31,7 +31,7 @@ const products=[
 {name:'Agua de rosas',cat:'Hidratantes',price:5,img:'assets/agua-rosas.jpg',desc:'Bruma floral refrescante para tu piel y tus rituales.'},
 {name:'Balm labios y mejillas natural',cat:'Maquillaje',price:4,desc:'Color natural para labios y mejillas.'},
 {name:'Sales de baño',cat:'Relajantes',price:5,desc:'Flores, sales y esencias para relajarte.'},
-{name:'Mezclas de té natural',cat:'Relajantes',price:4,desc:'Especias, hierbas y flores para una infusión relajante.'}
+{name:'Mezclas de té natural',cat:'Relajantes',price:4,img:'assets/mezclas-te.jpg',desc:'Especias, hierbas y flores para una infusión relajante.'}
 ,{name:'Kit de rosas',cat:'Kits',price:20,img:'assets/kit-rosas.jpg',desc:'Jabón, crema y agua de rosas para un ritual completo de hidratación.'}
 ];
 const grid=document.querySelector('#productGrid'),filters=document.querySelector('#filters'),searchInput=document.querySelector('#searchInput');let active='Todos',cart=[];
