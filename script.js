@@ -9,7 +9,7 @@ const products=[
 {name:'Crema de rosas',cat:'Hidratantes',price:'5 / 10',img:'assets/crema-rosas.jpg',desc:'Hidratante de día o de noche con aroma a rosas.'},
 {name:'Aceite de rosas',cat:'Aceites y serums',price:10,img:'assets/aceite-rosas.jpg',desc:'Hidrata rostro, cuerpo y manos.'},
 {name:'Jabón de vino',cat:'Jabonería artesanal',price:3,img:'assets/jabon-vino.jpg',desc:'Antioxidante y de efecto antiedad.'},
-{name:'Crema de vino',cat:'Hidratantes',price:'5 / 10',desc:'Rejuvenecedora, natural y sin químicos.'},
+{name:'Crema de vino',cat:'Hidratantes',price:'5 / 10',img:'assets/crema-vino.jpg',desc:'Rejuvenecedora, natural y sin químicos.'},
 {name:'Aceite de café',cat:'Aceites y serums',price:10,img:'assets/aceite-cafe.jpg',desc:'Hidratante y energizante para piel y cabello.'},
 {name:'Protector solar mineral',cat:'Cuidado personal',price:20,img:'assets/protector-solar.jpg',desc:'Protección mineral con zinc y cera de abeja.'},
 {name:'Botox natural anís',cat:'Aceites y serums',price:25,img:'assets/botox-anis.jpg',desc:'Cuidado nocturno para una piel más joven y brillante.'},
