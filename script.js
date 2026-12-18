@@ -14,7 +14,7 @@ const products=[
 {name:'Protector solar mineral',cat:'Cuidado personal',price:20,img:'assets/protector-solar.jpg',desc:'Protección mineral con zinc y cera de abeja.'},
 {name:'Botox natural anís',cat:'Aceites y serums',price:25,img:'assets/botox-anis.jpg',desc:'Cuidado nocturno para una piel más joven y brillante.'},
 {name:'Aceite de aguacate',cat:'Aceites y serums',price:10,desc:'Vitamina E para tonificar y nutrir la piel.'},
-{name:'Aceite de coco',cat:'Aceites y serums',price:7,img:'assets/serum-coco-xmas.jpg',desc:'Humectación para rostro y cuerpo.'},
+{name:'Serum de vitamina C',cat:'Aceites y serums',price:7,img:'assets/serum-coco-xmas.jpg',desc:'Serum iluminador y revitalizante para el cuidado facial.'},
 {name:'Manteca coco-karité',cat:'Mantecas corporales',price:8,img:'assets/mantequilla-coco-xmas.jpg',desc:'Hidratación profunda con grasas naturales.'},
 {name:'Crema de maracuyá',cat:'Hidratantes',price:'10 / 25',img:'assets/crema-maracuya.jpg',desc:'Ultrahidratante, con vitamina C.'},
 {name:'Exfoliante de menta',cat:'Mantecas corporales',price:15,img:'assets/exfoliante-menta.jpg',desc:'Menta refrescante y granos de café limpiadores.'},
