@@ -4,6 +4,7 @@ const products=[
 {name:'Jabón de miel',cat:'Jabonería artesanal',price:3,img:'assets/jabones-miel-xmas.jpg',desc:'Hidratante, antibacterial y nutritivo para pieles delicadas.'},
 {name:'Jabón de canela',cat:'Jabonería artesanal',price:3,img:'assets/jabon-canela.jpg',desc:'Jabón artesanal aromático con notas cálidas de canela.'},
 {name:'Jabón de avena',cat:'Jabonería artesanal',price:3,img:'assets/jabon-avena.jpg',desc:'Calma, hidrata y limpia suavemente.'},
+{name:'Jabón de café',cat:'Jabonería artesanal',price:3,img:'assets/jabon-cafe.jpg',desc:'Jabón artesanal de café para una limpieza suave y revitalizante.'},
 {name:'Shampoo de café',cat:'Cabello',price:3,img:'assets/jabon-cafe-xmas.jpg',desc:'Limpieza energizante y cuidado natural para el cabello.'},
 {name:'Crema de maracuyá',cat:'Hidratantes',price:'10 / 25',img:'assets/crema-maracuya.jpg',desc:'Ultrahidratante, con vitamina C.'},
 {name:'Gel de maracuyá',cat:'Hidratantes',price:10,img:'assets/jabon-gel-maracuya.jpg',desc:'Gel hidratante corporal de maracuyá.'},
