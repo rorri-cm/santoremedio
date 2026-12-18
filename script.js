@@ -29,8 +29,8 @@ const products=[
 {name:'Bruma de menta',cat:'Brumas',price:5,img:'assets/bruma-menta-xmas.jpg',desc:'Aroma refrescante para tu hogar.'},
 {name:'Bruma de cítricos',cat:'Brumas',price:5,img:'assets/bruma-citricos-xmas.jpg',desc:'Aroma vibrante y luminoso para tu hogar.'},
 {name:'Agua de rosas',cat:'Hidratantes',price:5,img:'assets/agua-rosas.jpg',desc:'Bruma floral refrescante para tu piel y tus rituales.'},
-{name:'Balm labios y mejillas natural',cat:'Maquillaje',price:4,desc:'Color natural para labios y mejillas.'},
-{name:'Sales de baño',cat:'Relajantes',price:5,desc:'Flores, sales y esencias para relajarte.'},
+{name:'Balm labios y mejillas natural',cat:'Maquillaje',price:4,img:'assets/lip-balm.jpg',desc:'Color natural para labios y mejillas.'},
+{name:'Sales de baño',cat:'Relajantes',price:5,img:'assets/sales-bano.jpg',desc:'Flores, sales y esencias para relajarte.'},
 {name:'Mezclas de té natural',cat:'Relajantes',price:4,img:'assets/mezclas-te.jpg',desc:'Especias, hierbas y flores para una infusión relajante.'}
 ,{name:'Kit de rosas',cat:'Kits',price:20,img:'assets/kit-rosas.jpg',desc:'Jabón, crema y agua de rosas para un ritual completo de hidratación.'}
 ];
