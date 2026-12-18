@@ -18,6 +18,7 @@ const products=[
 {name:'Manteca coco-karité',cat:'Mantecas corporales',price:8,img:'assets/mantequilla-coco-xmas.jpg',desc:'Hidratación profunda con grasas naturales.'},
 {name:'Crema de maracuyá',cat:'Hidratantes',price:'10 / 25',img:'assets/crema-maracuya.jpg',desc:'Ultrahidratante, con vitamina C.'},
 {name:'Exfoliante de menta',cat:'Mantecas corporales',price:15,img:'assets/exfoliante-menta.jpg',desc:'Menta refrescante y granos de café limpiadores.'},
+{name:'Exfoliante de café',cat:'Mantecas corporales',price:15,img:'assets/exfoliante-cafe.jpg',desc:'Exfoliante revitalizante con café para una piel suave y renovada.'},
 {name:'Manteca de café',cat:'Mantecas corporales',price:8,img:'assets/manteca-cafe.jpg',desc:'Reanimante y humectante con café orgánico.'},
 {name:'Vela para masajes',cat:'Relajantes',price:6,img:'assets/vela.jpg',desc:'Vela artesanal para masajes y momentos de relajación.'},
 {name:'Desodorante natural',cat:'Cuidado personal',price:3,img:'assets/desodorante-karite.jpg',desc:'Humectante y libre de químicos.'},
